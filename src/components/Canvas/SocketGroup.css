@@ -1,0 +1,41 @@
+.socket-group {
+  transition: opacity 0.2s;
+}
+
+.socket-group.dragging {
+  opacity: 0.9;
+}
+
+.socket-group.dragging .sockets rect {
+  stroke: #10b981;
+  stroke-width: 3;
+}
+
+.sockets {
+  cursor: move;
+  transition: transform 0.1s;
+}
+
+.socket-group.invalid rect {
+  fill: rgba(239, 68, 68, 0.1);
+  stroke: #ef4444;
+  stroke-width: 3;
+}
+
+.socket-group.invalid .sockets rect {
+  fill: rgba(239, 68, 68, 0.1) !important;
+  stroke: #ef4444;
+  stroke-width: 3;
+}
+.sockets rect {
+  transition: all 0.2s;
+}
+
+.sockets:hover rect {
+  stroke-width: 3;
+  filter: brightness(0.95);
+}
+
+.sockets:active {
+  cursor: grabbing;
+}

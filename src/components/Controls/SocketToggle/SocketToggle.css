@@ -1,0 +1,72 @@
+/* src/components/Controls/SocketToggle/SocketToggle.css */
+
+.socket-toggle-wrapper {
+  padding: 16px;
+  border-bottom: 1px solid #e5e7eb;
+  background: white;
+}
+
+.socket-toggle-label {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.socket-toggle-input {
+  position: absolute;
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.socket-toggle-text {
+  flex: 1;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.socket-toggle-switch {
+  position: relative;
+  width: 48px;
+  height: 24px;
+  background: #d1d5db;
+  border-radius: 24px;
+  transition: background 0.3s ease;
+  flex-shrink: 0;
+}
+
+.socket-toggle-input:checked + .socket-toggle-text + .socket-toggle-switch {
+  background: #10b981;
+}
+
+.socket-toggle-input:disabled + .socket-toggle-text + .socket-toggle-switch {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.socket-toggle-slider {
+  position: absolute;
+  width: 20px;
+  height: 20px;
+  background: white;
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+  transition: transform 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+.socket-toggle-input:checked + .socket-toggle-text + .socket-toggle-switch .socket-toggle-slider {
+  transform: translateX(24px);
+}
+
+.socket-toggle-label:hover .socket-toggle-switch {
+  background: #9ca3af;
+}
+
+.socket-toggle-input:checked + .socket-toggle-text + .socket-toggle-switch:hover {
+  background: #059669;
+}

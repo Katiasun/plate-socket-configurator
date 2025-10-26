@@ -1,0 +1,52 @@
+/* src/components/Common/DimensionInput.css */
+
+.dimension-input {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.dimension-input label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+}
+
+.input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.dimension-input input {
+  width: 100%;
+  padding: 8px 35px 8px 12px;
+  border: 2px solid #d1d5db;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: all 0.2s;
+}
+
+.dimension-input input:focus {
+  outline: none;
+  border-color: #10b981;
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.1);
+}
+
+.dimension-input input:invalid,
+.dimension-input input.error {
+  border-color: #ef4444;
+}
+
+.unit {
+  position: absolute;
+  right: 12px;
+  font-size: 13px;
+  color: #6b7280;
+  pointer-events: none;
+}
+
+.error-message {
+  font-size: 12px;
+  color: #ef4444;
+}
