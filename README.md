@@ -110,8 +110,8 @@ Vite React TS Template
 
 TypeScript ESLint
 
-```
 ## Screenshots
+
 Main view:
 ![Main view](public/screenshots/desktop1.png)
 ![Main view](public/screenshots/desktop2.png)
@@ -123,4 +123,7 @@ Mobile view:
 
 Tablet view:
 ![Main view](public/screenshots/tablet.png)
+
+```
+
 ```
